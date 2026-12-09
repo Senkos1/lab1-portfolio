@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Учебное портфолио по веб-разработке. Автор — Кирпиков М.Н.">
+  <title>Кирпиков М.Н — веб-портфолио</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top"><span class="brand__mark" aria-hidden="true">К</span> Кирпиков М.Н</a>
+      <div class="site-header__actions">
+      </div>
+      <nav class="site-nav" id="site-nav" aria-label="Разделы сайта">
+        <a class="site-nav__link" href="#about">О себе</a>
+        <a class="site-nav__link" href="#skills">Навыки</a>
+        <a class="site-nav__link" href="#portfolio">Работы</a>
+        <a class="site-nav__link" href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section hero" id="about" aria-labelledby="about-title">
+      <div class="container hero__grid">
+        <div>
+          <p class="eyebrow">Обо мне</p>
+          <h1 id="about-title">Кирпиков М.Н<br><span>Веб-разработка.</span></h1>
+          <p class="hero__intro">Изучаю фронтенд и собираю учебные проекты, в которых практика начинается с дизайна и заканчивается проверкой в браузере.</p>
+          <p>Работаю с HTML, CSS и JavaScript. В этом портфолио собраны упражнения по вёрстке, работе с данными и организации стилей.</p>
+          <a class="button hero__button" href="#portfolio">Смотреть работы <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-art__window">
+            <div class="hero-art__bar">● ● ● <span>portfolio / index.html</span></div>
+            <div class="hero-art__code">
+              &lt;main&gt;<br>
+              &nbsp; &lt;section&gt;<br>
+              &nbsp; &nbsp; <strong>Моё портфолио</strong><br>
+              &nbsp; &lt;/section&gt;<br>
+              &lt;/main&gt;
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tinted" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section__heading">
+          <h2 id="skills-title">Навыки</h2>
+
+        </div>
+        <div class="skill-list" id="skill-list">
+          <article class="skill-card">
+            <div class="skill-card__heading">
+              <h3>HTML</h3>
+              <span>85%</span>
+            </div>
+            <progress class="skill-card__progress" aria-label="Уровень HTML" value="85" max="100"></progress>
+            <p>Семантическая разметка, формы и доступная навигация.</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-card__heading">
+              <h3>CSS</h3>
+              <span>75%</span>
+            </div>
+            <progress class="skill-card__progress" aria-label="Уровень CSS" value="75" max="100"></progress>
+            <p>Адаптивные сетки, Flexbox и оформление компонентов.</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-card__heading">
+              <h3>JavaScript</h3>
+              <span>65%</span>
+            </div>
+            <progress class="skill-card__progress" aria-label="Уровень JavaScript" value="65" max="100"></progress>
+            <p>Обработка событий, валидация форм и работа с JSON.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="portfolio" aria-labelledby="portfolio-title">
+      <div class="container">
+        <div class="section__heading"><h2 id="portfolio-title">Учебные работы</h2></div>
+        <div class="project-list" id="project-list">
+          <article class="project-card">
+            <img class="project-card__image" src="images/portfolio.webp" alt="Макет сайта-визитки со светлым фоном и синей иллюстрацией" width="640" height="360" loading="lazy">
+            <div class="project-card__body">
+              <p class="project-card__category">HTML · CSS</p>
+              <h3>Сайт-визитка</h3>
+              <p>Одностраничное портфолио с семантической разметкой и адаптивной сеткой.</p>
+            </div>
+          </article>
+          <article class="project-card">
+            <img class="project-card__image" src="images/gallery.webp" alt="Макет галереи с тремя карточками работ" width="640" height="360" loading="lazy">
+            <div class="project-card__body">
+              <p class="project-card__category">jQuery · JSON</p>
+              <h3>Интерактивная галерея</h3>
+              <p>Карточки работ из JSON и модальное окно с подробностями проекта.</p>
+            </div>
+          </article>
+          <article class="project-card">
+            <img class="project-card__image" src="images/themes.webp" alt="Макеты одного интерфейса в светлой и тёмной темах" width="640" height="360" loading="lazy">
+            <div class="project-card__body">
+              <p class="project-card__category">SCSS · BEM</p>
+              <h3>Светлая и тёмная темы</h3>
+              <p>Два оформления интерфейса с общей структурой компонентов.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tinted" id="contacts" aria-labelledby="contacts-title">
+      <div class="container contacts">
+        <div>
+          <h2 id="contacts-title">Контакты</h2>
+          <address class="contacts__links">
+            <a href="mailto:kirpikov073@gmail.com">kirpikov073@gmail.com</a>
+            <a href="tel:+70000000000">+70000000000</a>
+            <div class="contacts__socials">
+              <a href="https://t.me/">Telegram</a>
+              <a href="https://vk.com/">ВКонтакте</a>
+            </div>
+          </address>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>© 2026 Кирпиков М.Н</p>
+      <a href="#about">О себе</a>
+      <a href="#contacts">Контакты</a>
+    </div>
+  </footer>
+
+</body>
+</html>
